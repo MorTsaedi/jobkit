@@ -1,0 +1,14 @@
+# Your personal data. This folder never goes to GitHub.
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Exports and local files
+*.zip
+.DS_Store
+.idea/
+.vscode/

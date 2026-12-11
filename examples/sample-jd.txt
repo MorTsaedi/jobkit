@@ -1,0 +1,12 @@
+Senior Back-End Engineer, Platform (Remote, Europe)
+
+We build a developer platform used by thousands of teams. You will work on Python
+services, PostgreSQL, Redis and Kafka, and you will own reliability: observability,
+latency budgets and incident response. Kubernetes and Terraform experience is a
+plus. We sponsor visas and help with relocation.
+
+What you will do
+- Design REST and gRPC APIs for internal and external customers.
+- Improve search and retrieval quality on a large document corpus.
+- Add tests, CI/CD and monitoring to services that run at scale.
+- Work with Docker, AWS and Linux in production.

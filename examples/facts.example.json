@@ -1,0 +1,131 @@
+{
+  "summary": [
+    {
+      "id": "main",
+      "tags": [],
+      "text": "Back-end engineer with 5 years building web APIs and data pipelines for B2B products. Replace this paragraph with your own approved summary, in three sentences or less."
+    }
+  ],
+  "jobs": [
+    {
+      "id": "job-one",
+      "title": "Back-End Developer",
+      "org": "Example Company",
+      "dates": "01/2022 - Present",
+      "location": "Remote",
+      "limit": 3,
+      "extra": "",
+      "bullets": [
+        {
+          "id": "b1",
+          "tags": ["api", "python"],
+          "text": "Built REST APIs in Python and FastAPI for a product used by 20,000 people."
+        },
+        {
+          "id": "b2",
+          "tags": ["postgres", "perf"],
+          "text": "Cut p95 latency by 40% by adding indexes and caching to PostgreSQL queries."
+        },
+        {
+          "id": "b3",
+          "tags": ["testing", "refactor"],
+          "text": "Added automated tests and reduced production bugs by 30%."
+        }
+      ]
+    },
+    {
+      "id": "job-two",
+      "title": "Junior Developer",
+      "org": "Earlier Company",
+      "dates": "06/2019 - 12/2021",
+      "location": "On site",
+      "limit": 2,
+      "bullets": [
+        {
+          "id": "b4",
+          "tags": ["php", "product"],
+          "text": "Maintained a PHP application and handled support tickets for 500 customers."
+        },
+        {
+          "id": "b5",
+          "tags": ["pipeline"],
+          "text": "Wrote nightly data imports that kept the customer dashboard up to date."
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-one",
+      "title": "Open Source Project | Solo | 2024 - Present",
+      "meta": "Source: github.com/your-name/project",
+      "limit": 2,
+      "bullets": [
+        {
+          "id": "p1",
+          "tags": ["search", "embeddings"],
+          "text": "Built a semantic search tool over PDF files with embeddings and a small web interface."
+        },
+        {
+          "id": "p2",
+          "tags": ["ownership", "docs"],
+          "text": "Wrote the setup guide and tests, and now answer issues from users."
+        }
+      ]
+    }
+  ],
+  "education": {
+    "bold": "Bachelor of Engineering | Your University | 09/2015 - 06/2019",
+    "italic": "Your City, Your Country"
+  },
+  "skills": [
+    {
+      "id": "lang",
+      "label": "Languages",
+      "tags": ["python", "ts", "go"],
+      "text": "Python, TypeScript, Go, SQL"
+    },
+    {
+      "id": "back",
+      "label": "Back-End",
+      "tags": ["api", "python", "node"],
+      "text": "FastAPI, Node.js, REST APIs"
+    },
+    {
+      "id": "db",
+      "label": "Databases",
+      "tags": ["postgres", "redis"],
+      "text": "PostgreSQL, Redis, SQLite"
+    },
+    {
+      "id": "devops",
+      "label": "DevOps",
+      "tags": ["devops", "cloud", "linux"],
+      "text": "Docker, GitHub Actions, Linux, AWS"
+    }
+  ],
+  "skill_extras": {
+    "lang": [["go", "Go"]],
+    "back": [["api", "GraphQL"]],
+    "db": [["streaming", "Kafka"]],
+    "devops": [["k8s", "Kubernetes"], ["iac", "Terraform"]]
+  },
+  "keywords": {
+    "python": ["python"], "typescript": ["ts"], "javascript": ["js"], "go ": ["go"],
+    "golang": ["go"], "fastapi": ["python", "api"], "node": ["node"],
+    "postgres": ["postgres"], "redis": ["redis"], "elasticsearch": ["search"],
+    "vector": ["vector"], "embedding": ["embeddings"], "semantic": ["search", "embeddings"],
+    "search": ["search"], "rag": ["ml", "search"], "llm": ["ml"],
+    "machine learning": ["ml"], "pipeline": ["pipeline"], "etl": ["pipeline"],
+    "kafka": ["streaming"], "api": ["api"], "rest": ["api"], "microservice": ["api"],
+    "docker": ["devops"], "kubernetes": ["k8s"], "terraform": ["iac"], "aws": ["cloud"],
+    "gcp": ["cloud"], "linux": ["linux"], "ci/cd": ["devops"], "observability": ["ops"],
+    "monitoring": ["ops"], "sre": ["ops"], "latency": ["perf"], "performance": ["perf"],
+    "scale": ["scale"], "scalab": ["scale"], "test": ["testing"], "tdd": ["testing"],
+    "refactor": ["refactor"], "legacy": ["refactor"], "react": ["react"],
+    "frontend": ["react"], "front-end": ["react"], "product": ["product"],
+    "ownership": ["ownership"], "distributed": ["scale"], "docs": ["docs"]
+  },
+  "languages": "English: fluent · Other language: native",
+  "letter_note": ""
+}

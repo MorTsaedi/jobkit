@@ -1,0 +1,30 @@
+{
+  "name": "Your Name",
+  "headline": "SOFTWARE ENGINEER | BACK-END",
+  "email": "you@example.com",
+  "phone": "+10000000000",
+  "phone_display": "(+1) 000 000 0000",
+  "linkedin": "linkedin.com/in/your-name",
+  "github": "github.com/your-name",
+  "portfolio": "https://example.com",
+  "location": "Your City, Your Country",
+  "needs_sponsorship": true,
+  "availability": "Available for visa sponsorship",
+  "notice": "2 weeks",
+  "salary": "",
+  "expected_pages": null,
+  "master_resume": "data/master-resume.pdf",
+  "resume": "data/resume.pdf",
+  "output_dir": "data/artifacts",
+  "boards": {
+    "slugs": [
+      "resend", "railway", "render", "coder", "temporal", "clickhouse", "supabase", "vanta",
+      "sanity", "revenuecat", "kong", "e2b", "deepgram", "fireworks", "langchain", "mistral",
+      "elevenlabs", "vercel", "neon", "turso", "posthog", "grafana", "sentry", "datadog",
+      "replit", "n8n", "deepl", "mollie", "spoton", "clickup", "gitlab", "atlassian"
+    ],
+    "title_include": "(engineer|developer|sre|platform|infrastructure|backend|back-end|data|python|machine learning|\\bml\\b|\\bai\\b|search|devops|architect)",
+    "title_exclude": "(manager|director|intern|graduate|sales|support|recruit|designer|marketing|account|counsel|legal|finance|office|head of|analyst|mobile|ios|android|frontend|front-end|front end|security|\\bqa\\b|test engineer|customer|technical writer|evangelist|advocate|recruiter|design|scientist|research)",
+    "locations": "(europe|emea|remote|anywhere|worldwide|germany|netherlands|poland|spain|portugal|estonia|lithuania|latvia|romania|bulgaria|hungary|czech|prague|singapore|dubai|uae|malaysia|indonesia|thailand|turkey|türkiye|united kingdom|\\buk\\b|ireland|france|italy|sweden|denmark|finland|switzerland|austria|belgium|argentina|brazil|mexico|india|global)"
+  }
+}
